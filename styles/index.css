@@ -1,0 +1,112 @@
+:root {
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #faf9f7;
+  color: #222;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.title {
+  font-size: 2.25rem;
+  margin: 0;
+}
+.tagline {
+  margin: 0.25rem 0 1rem 0;
+  color: #555;
+}
+
+.info {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.category {
+  margin: 1.25rem 0;
+}
+.category h2 {
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.25rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.menu-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(40,40,40,0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.menu-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.menu-name {
+  margin: 0;
+  font-size: 1.1rem;
+}
+.menu-price {
+  font-weight: 600;
+}
+
+.menu-desc {
+  margin: 0.25rem 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.menu-meta {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: auto;
+}
+
+.menu-category {
+  background: #f3f3f3;
+  padding: 0.2rem 0.5rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.veg-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  background: #e6f7ec;
+  color: #1b7a3a;
+  border: 1px solid rgba(27,122,58,0.12);
+  font-size: 0.85rem;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 2rem;
+  color: #666;
+  font-size: 0.95rem;
+}
